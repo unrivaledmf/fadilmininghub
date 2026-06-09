@@ -1,0 +1,6 @@
+{
+  "name": "Fadil Mining Hub",
+  "description": "Central hub for Fadil Mining applications, including Lattice and Journals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
